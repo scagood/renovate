@@ -29,6 +29,12 @@
   "postUpdateOptions": [
     "yarnDedupeFewer"
   ],
+  "logLevelRemap": [
+    {
+      "matchMessage": "/^Some release\\(s\\) did not have a releaseTimestamp/",
+      "newLogLevel": "debug"
+    }
+  ],
   "packageRules": [
     {
       "matchPackageNames": [ "*" ],
